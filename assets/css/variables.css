@@ -1,0 +1,57 @@
+:root {
+  --pulse-primary: #FFC04D;
+  --pulse-secondary: #FF9F1C;
+  --pulse-accent: #FF7A00;
+  --pulse-bg: #F8FAFC;
+  --pulse-surface: rgba(255, 255, 255, 0.7);
+  --pulse-surface-strong: rgba(255, 255, 255, 0.95);
+  --pulse-text: #0F172A;
+  --pulse-text-muted: #64748B;
+  --pulse-border: rgba(15, 23, 42, 0.08);
+  --pulse-shadow: 0 8px 32px rgba(15, 23, 42, 0.06);
+  --pulse-shadow-hover: 0 16px 48px rgba(15, 23, 42, 0.12);
+  --pulse-radius: 16px;
+  
+  --primary: var(--pulse-primary);
+  --secondary: var(--pulse-secondary);
+  --accent: var(--pulse-accent);
+  --success: #22C55E;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+  --bg-light: var(--pulse-bg);
+  --bg-dark: #0F172A;
+  --surface: var(--pulse-surface);
+  --surface-strong: var(--pulse-surface-strong);
+  --text-primary: var(--pulse-text);
+  --text-secondary: var(--pulse-text-muted);
+  --border: var(--pulse-border);
+  --shadow-soft: var(--pulse-shadow);
+  --shadow-strong: var(--pulse-shadow-hover);
+  --radius-xl: var(--pulse-radius);
+  --radius-lg: 12px;
+  --radius-md: 8px;
+  --radius-sm: 4px;
+}
+
+body[data-theme="dark"] {
+  --pulse-primary: #FFC04D;
+  --pulse-secondary: #FFB347;
+  --pulse-accent: #FF8C00;
+  --pulse-bg: #0F172A;
+  --pulse-surface: rgba(15, 23, 42, 0.8);
+  --pulse-surface-strong: rgba(15, 23, 42, 0.98);
+  --pulse-text: #F8FAFC;
+  --pulse-text-muted: #d0d4d9;
+  --pulse-border: rgba(255, 255, 255, 0.1);
+  --pulse-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  --pulse-shadow-hover: 0 16px 48px rgba(0, 0, 0, 0.8);
+  
+  --bg-light: var(--pulse-bg);
+  --surface: var(--pulse-surface);
+  --surface-strong: var(--pulse-surface-strong);
+  --text-primary: var(--pulse-text);
+  --text-secondary: var(--pulse-text-muted);
+  --border: var(--pulse-border);
+  --shadow-soft: var(--pulse-shadow);
+  --shadow-strong: var(--pulse-shadow-hover);
+}

@@ -1,0 +1,64 @@
+@media (max-width: 1200px) {
+  .app-shell {
+    grid-template-columns: 240px minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+  .sidebar {
+    display: none;
+  }
+  .hero-grid,
+  .chat-shell {
+    grid-template-columns: 1fr;
+  }
+  .grid-3 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-shell {
+    padding: 14px 12px 30px;
+  }
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+  .topbar .search-pill {
+    display: none;
+  }
+  .topbar .d-flex.align-items-center.gap-2 {
+    gap: 0.45rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .auth-card,
+  .premium-card,
+  .post-card {
+    padding: 1rem;
+  }
+  .hero-grid {
+    gap: 12px;
+  }
+  .display-4 {
+    font-size: 2rem;
+  }
+  .stories-shell {
+    top: 76px;
+  }
+  .feed-scroll-area {
+    max-height: none;
+    overflow: visible;
+  }
+  .comment-form {
+    flex-direction: column;
+  }
+  .comment-form .btn {
+    width: 100%;
+  }
+}
