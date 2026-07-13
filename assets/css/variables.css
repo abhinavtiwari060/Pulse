@@ -44,7 +44,7 @@ body[data-theme="dark"] {
   --pulse-surface: rgba(15, 23, 42, 0.8);
   --pulse-surface-strong: rgba(15, 23, 42, 0.98);
   --pulse-text: #F8FAFC;
-  --pulse-text-muted: #ffffff !important;
+  --pulse-text-muted: #2d2b2b !important;
   --pulse-border: rgba(255, 255, 255, 0.1);
   --pulse-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
   --pulse-shadow-hover: 0 16px 48px rgba(0, 0, 0, 0.8);
